@@ -1,0 +1,1 @@
+- Cookie manager // https://opt-out.ferank.eu/fr/
