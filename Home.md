@@ -15,4 +15,5 @@ Ressources gather all my favourite links and other stuff
 - https://medium.com/thrive-global/21-quotes-that-if-applied-change-boys-into-men-3e124aff36f8
 
 - http://www.sansfrancis.co/
+- https://datagifmaker.withgoogle.com
 
