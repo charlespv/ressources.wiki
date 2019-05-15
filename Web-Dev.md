@@ -22,7 +22,7 @@
 
 ### Components
 
-- https://storybook.js.org/   // Tool to develop components in a isolate environement
+- https://storybook.js.org/   // Tool to develop components in a isolate environment
 - https://quasar-framework.org/ // Famous design systeme adapter in components
 
 ### Cartography
