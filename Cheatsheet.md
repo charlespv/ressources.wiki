@@ -1,4 +1,4 @@
-__TOC__
+[[_TOC_]]
 
 ## Virtual env
 
