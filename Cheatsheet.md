@@ -1,6 +1,6 @@
-## Python
+[TOC]
 
-### Virtual env
+## Virtual env
 
 ```
 Windows (dans le CMD) : `Disk:\\path\to\wrf-venv\Scripts\activate`
