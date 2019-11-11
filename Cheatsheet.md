@@ -1,18 +1,13 @@
-# Cheatsheet
-
 ## Python
 
 ### Virtual env
 
 ```
-Virtualenv
 Windows (dans le CMD) : `Disk:\\path\to\wrf-venv\Scripts\activate`
 
-MacOs :
-```
-$ source name_of_your_venv/bin/activate
+MacOs : 
+source name_of_your_venv/bin/activate
 $ deactivate
-```
 
 Installer les dépendances.
 `pip install -r requirements.txt`
